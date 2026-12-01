@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Equity Research · Plano de Carreira</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#0B0E14;--card:#131722;--bd:#2A2E39;--g:#00C805;--b:#2962FF;--a:#FF9800;--t:#D1D4DC;--m:#787B86;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--t);font:15px/1.5 Inter,system-ui,sans-serif}
+.w{max-width:1000px;margin:0 auto;padding:14px}
+h1{font:600 20px 'IBM Plex Mono',monospace;margin:0;color:#fff}h1 span{color:var(--g)}
+h2{font-size:17px;margin:0 0 8px;color:#fff}h3{font-size:14px;margin:12px 0 6px;color:var(--b)}
+header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px}
+button{background:var(--card);color:var(--t);border:1px solid var(--bd);border-radius:6px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer}
+button:hover{border-color:var(--b)}button.on{background:var(--b);border-color:var(--b);color:#fff}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:10px}.tabs button{white-space:nowrap}
+.tab{display:none}.tab.show{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.k{font:12px 'IBM Plex Mono',monospace;color:var(--m);text-transform:uppercase}.v{font-size:15px;color:#fff;margin-top:4px}
+.big{font:600 28px 'IBM Plex Mono',monospace;color:var(--g)}
+.bar{height:14px;background:#1e222d;border-radius:7px;overflow:hidden;border:1px solid var(--bd)}.bar i{display:block;height:100%;width:0;background:var(--g);transition:width .4s}
+label.t{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #1c202b;cursor:pointer}
+label.t input{accent-color:var(--g);width:18px;height:18px;margin-top:2px;flex:none}label.t.d span{color:var(--g);text-decoration:line-through;opacity:.8}
+.tag{display:inline-block;font:11px 'IBM Plex Mono',monospace;padding:2px 7px;border-radius:4px;border:1px solid var(--a);color:var(--a);margin-left:6px}
+.al{border-left:3px solid var(--a);padding:8px 12px;background:#1a1710;border-radius:4px;margin:8px 0;font-size:14px}
+textarea{width:100%;min-height:90px;background:var(--bg);color:var(--t);border:1px solid var(--bd);border-radius:6px;padding:8px;font:inherit;resize:vertical}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid var(--bd);padding:7px;text-align:left;vertical-align:top}th{color:var(--m);font:12px 'IBM Plex Mono',monospace}
+.wrap{overflow-x:auto}.pomo{text-align:center}.pomo .big{font-size:48px;color:#fff}
+ul{margin:4px 0;padding-left:20px}a{color:var(--b)}small{color:var(--m)}
+</style></head><body><div class="w">
+<header><h1>EQUITY<span>.</span>RESEARCH // PLANO 2026→2030</h1>
+<div><button id="ex">Exportar Progresso (JSON)</button> <button id="rs">Resetar</button></div></header>
+<nav class="tabs" id="tabs"></nav>
+
+<section class="tab" id="t0">
+<div class="card"><div class="k">Progresso geral</div><div class="big" id="pc">0%</div><div class="bar"><i id="pb"></i></div><small id="pn"></small></div>
+<div class="grid">
+<div class="card"><div class="k">Próximo marco</div><div class="v" id="nm"></div></div>
+<div class="card"><div class="k">Foco atual</div><div class="v" id="fc"></div></div>
+<div class="card"><div class="k">Horas semanais planejadas</div><div class="v">≈ 17h <small>(almoço 3h + noites 6h15 + fim de semana 8h)</small></div></div>
+<div class="card"><div class="k">Contagem até o Summer Job em SP</div><div class="big" id="cd" style="font-size:22px"></div><small>Meta estimada: dez/2029 (ajuste conforme seu calendário)</small></div>
+</div>
+<div class="card"><h2>Perfil</h2><p>Curitiba-PR → São Paulo (Faria Lima/Leblon). Auxiliar Administrativo na MRV (Gestão Administrativa/DP). Graduação em 2027, turno noturno: Plano A Economia UFPR · Plano B Economia FAE. Excel: inseguro → expert sem mouse. Inglês A2/B1 → C1. Contabilidade/Finanças: do zero. SQL: só relatórios prontos. Orçamento zero: Fase 1 100% gratuita.</p>
+<div class="al">Vantagem do noturno: estagiar em horário comercial desde o 1º/2º semestre.</div></div>
+<div class="card"><h2>Diário de bordo</h2><textarea data-n="diario" placeholder="Anotações pessoais (salvas automaticamente)"></textarea></div>
+</section>
+
+<section class="tab" id="t1"><div id="rm"></div></section>
+
+<section class="tab" id="t2">
+<div class="card"><h2>Linha do dia (dia útil)</h2><div class="wrap"><table>
+<tr><th>Horário</th><th>Atividade</th></tr>
+<tr><td>06:40</td><td>Saída de casa · deslocamento: podcast financeiro (Touch Base, Market Makers, Stock Pickers) ou áudio de inglês</td></tr>
+<tr><td>08:00–18:00</td><td>MRV · aplique Excel no trabalho; procure demandas de dados/custos</td></tr>
+<tr><td>12:00–13:00</td><td>Almoço: 30–40 min de micro-estudo (ver abaixo)</td></tr>
+<tr><td>18:50</td><td>Chegada · jantar e descanso</td></tr>
+<tr><td>19:30–21:00</td><td>Bloco noturno (1h–1h30) por tema</td></tr></table></div></div>
+<div class="card"><h2>Almoço (30–40 min)</h2><ul><li>Seg/Qua: 1 episódio de podcast financeiro ou notícia de RI (Valor, Brazil Journal)</li><li>Ter/Qui: 20 flashcards de inglês financeiro (Anki) + 1 parágrafo de relatório em inglês</li><li>Sex: 1 página do release de uma empresa (MRV, Copel, Rumo)</li></ul></div>
+<div class="card"><h2>Blocos noturnos e fins de semana</h2><div class="wrap"><table>
+<tr><th>Dia</th><th>Tema</th><th>Entrega</th></tr>
+<tr><td>Seg / Qua</td><td>Contabilidade & Valuation</td><td>1 aula + resolver DRE/Balanço/DFC</td></tr>
+<tr><td>Ter / Qui</td><td>Excel & Inglês (50/40 min)</td><td>1 exercício sem mouse + leitura/escrita em inglês</td></tr>
+<tr><td>Sex</td><td>Leitura de Releases</td><td>Anotar 5 números-chave e 1 dúvida</td></tr>
+<tr><td>Sábado</td><td>Modelagem pesada no Excel, 08:30–12:00 e 14:00–16:00</td><td>Modelo da MRV (DRE → FCF), sem mouse</td></tr>
+<tr><td>Domingo</td><td>Prática + revisão, 09:00–12:00; 20:00 planejamento semanal</td><td>Revisar erros, SQL básico (SELECT/JOIN/WHERE), marcar metas</td></tr></table></div></div>
+<div class="card pomo"><h2>Pomodoro</h2><div class="big" id="pt">25:00</div><div style="margin:10px 0"><button id="p1">Iniciar</button> <button id="p2">Pausar</button> <button id="p3">Reiniciar</button> <button id="p4">Modo: Foco 25</button></div><small>Sessões concluídas: <b id="ps">0</b></small></div>
+</section>
+
+<section class="tab" id="t3"><div id="tr"></div></section>
+<section class="tab" id="t4"><div id="cs"></div></section>
+</div>
+<script>
+var KEY='er_plan_v1',S;
+try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){S={}}
+S.c=S.c||{};S.n=S.n||{};S.tr=S.tr||'ufpr';S.pm=S.pm||0;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var PH=[
+{id:'f1',t:'Fase 1 · Agora – Dez/2026',s:'Sobrevivência e transição interna na MRV',i:[
+'Mapear gestores de Controladoria, FP&A, Orçamento de Obras e Crédito Imobiliário na MRV',
+'Pedir ao seu gestor tarefas com dados (custo de pessoal, indicadores do DP) para mostrar valor',
+'Refazer uma planilha do DP com tabelas, XLOOKUP/PROCV e tabela dinâmica',
+'Decorar 30 atalhos de Excel e fazer 1 exercício por dia sem mouse',
+'Contabilidade básica gratuita: entender DRE, Balanço e Fluxo de Caixa',
+'Ler os 4 últimos Releases de Resultados da MRV (MRVE3)',
+'Tomar um café com 1 pessoa de Controladoria/FP&A e pedir feedback',
+'Inglês: 15 min por dia no almoço (Anki + leitura de notícias financeiras)',
+'Criar LinkedIn profissional e planilha de acompanhamento de candidaturas',
+'Definir a rota de ingresso 2027 (UFPR como Plano A, FAE como Plano B)']},
+{id:'f2',t:'Fase 2 · 2027 – 1º ano de faculdade noturna',s:'Rede, ligas e estágio já no 1º/2º semestre',i:[
+'Buscar estágio em horário comercial já no 1º/2º semestre (finanças, controladoria, assets)',
+'Construir um modelo das 3 demonstrações (DRE, BP, DFC) de uma empresa listada',
+'Inglês B2: ler 1 relatório de research por semana',
+'SQL básico: SELECT, WHERE e JOIN em 20 exercícios práticos',
+'Atualizar CV e LinkedIn a cada semestre']},
+{id:'f3',t:'Fase 3 · 2028–2029 · Tração em Curitiba',s:'Estágios locais e Book de Teses',i:[
+'Estágio-alvo: gestoras/assets locais ou Multi-Family Offices de Curitiba',
+'Estágio-alvo: RI ou M&A em Copel, Sanepar, Rumo ou O Boticário',
+'Relatório próprio nº 1 (tese + DCF)','Relatório próprio nº 2 (tese + DCF)','Relatório próprio nº 3 (tese + DCF)',
+'Montar o Book de Teses em PDF com os 3 relatórios e modelos',
+'Inglês C1: escrever 1 resumo de tese em inglês e revisar',
+'Migrar para cursos pagos de elite com renda de estágio (FK Partners, Saint Paul, Wall Street Prep)']},
+{id:'f4',t:'Fase 4 · 2029–2030+ · O salto para SP',s:'Summer Internship, testes técnicos, mudança e CNPI',i:[
+'Mapear processos seletivos de Summer Internship (BTG, Itaú BBA, XP, Safra, BofA)',
+'Treinar testes técnicos de modelagem (DCF, LBO básico, múltiplos) com cronômetro',
+'Entrevistas simuladas: contabilidade, valuation e fit',
+'Networking ativo com analistas de Research em SP',
+'Planejar a mudança para SP (moradia, reserva e data)',
+'Estudar e fazer a certificação CNPI']}];
+var UF=['Entrar no processo seletivo da Liga de Mercado Financeiro (LMF UFPR)','Fazer rede com veteranos de Economia noturno e egressos em Curitiba','Buscar equipe/vaga para o CFA Research Challenge (confirme edital com a coordenação)','Usar o noturno para estágio no 1º/2º semestre via mural/CIEE e rede da liga'];
+var FA=['Entrar na Liga de mercado financeiro da FAE','Usar a rede de empresas parceiras e do núcleo de carreiras da FAE','Verificar participação da FAE no CFA Research Challenge e montar equipe','Usar o noturno para estágio no 1º/2º semestre em empresas parceiras'];
+var DIF={ufpr:'Federal e gratuita, rede de egressos ampla, maior concorrência por vagas nas ligas e processos seletivos mais disputados. Boa para reputação acadêmica e pesquisa.',fae:'Privada (mensalidade; veja bolsas/descontos), turmas menores, contato próximo com empresas locais e núcleo de carreira. Pode facilitar estágio rápido em Curitiba.'};
+var CS=['Baixe o último Release de Resultados na página de RI da MRV e leia o sumário executivo','VSO (Vendas sobre Oferta): mede o ritmo de vendas; anote a evolução trimestral e compare com o histórico','Margem Bruta: separe efeito de preço, custo de obra (INCC) e mix de produtos','Lançamentos (VGV): veja volume, regiões e preço médio; avalie a qualidade do crescimento','Queima/Geração de Caixa: aponte se a empresa consome ou gera caixa e por quê (obras, repasses, terrenos)','Pró-Soluto: entenda o financiamento direto ao cliente, o prazo de recebimento e o risco de inadimplência/distrato','Monte um modelo no Excel: receita → margem → despesas → lucro → FCF; compare com consenso','Escreva um relatório de 2–4 páginas: tese, riscos, valuation (DCF + múltiplos) e recomendação','Peça feedback a um colega de Controladoria/FP&A e publique no LinkedIn']
+var SK=[
+{n:'Contabilidade & Valuation',a:['Fundamentei e Eduardo Cavalcanti: leitura de balanços','TC School: finanças básicas','Jovens de Negócios / Fábio Holder: conceitos básicos','Aswath Damodaran (YouTube NYU Stern): valuation','Sites de RI: MRV, Copel e Rumo (releases e apresentações)'],b:'FK Partners (modelagem e valuation), Saint Paul, Damodaran Online e Wall Street Prep, quando houver renda de estágio'},
+{n:'Excel para Research',a:['ExcelIsFun (YouTube): fundamentos e finanças','Praticar 1 exercício diário só com teclado (Alt, Ctrl+Shift, F2, F4)','Refazer a planilha do DP e depois modelar o release da MRV','Treinar XLOOKUP, tabelas dinâmicas e atalhos de formatação'],b:'Curso de Modelagem Financeira (FK Partners ou Wall Street Prep) e simulados de teste técnico'},
+{n:'Inglês A2 → C1',a:['Canais de inglês financeiro no YouTube (Bloomberg, CNBC, Investopedia)','Anki: vocabulário de finanças (EBITDA, margin, guidance)','Ler resumo de resultados em inglês no RI de empresas globais','Escrever 3 frases por dia sobre uma empresa'],b:'Aulas particulares ou curso com foco em escrita corporativa e financeira'},
+{n:'SQL para Análise',a:['SQLBolt e Mode SQL Tutorial (gratuitos)','Praticar SELECT, WHERE e JOIN com dados públicos (B3, CVM)','Pedir acesso a bases do trabalho para consultas simples'],b:'Curso aplicado de SQL/BI se o estágio exigir'}];
+var tabs=['Visão Geral','Roadmap','Rotina','Trilha Técnica','Caso MRV'];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function item(id,txt){return '<label class="t'+(S.c[id]?' d':'')+'"><input type="checkbox" data-c="'+id+'"'+(S.c[id]?' checked':'')+'><span>'+esc(txt)+'</span></label>'}
+function ids(){var r=[];PH.forEach(function(p){p.i.forEach(function(x,k){r.push({id:p.id+'-'+k,t:x,p:p})});if(p.id=='f2'){(S.tr=='ufpr'?UF:FA).forEach(function(x,k){r.push({id:'f2'+S.tr+'-'+k,t:x,p:p})})}});CS.forEach(function(x,k){r.push({id:'cs-'+k,t:x,p:{t:'Caso MRV'}})});return r}
+function render(){
+var h='';PH.forEach(function(p){h+='<div class="card"><h2>'+p.t+'</h2><small>'+p.s+'</small>';
+p.i.forEach(function(x,k){h+=item(p.id+'-'+k,x)});
+if(p.id=='f2'){h+='<h3>Trilha da faculdade</h3><div><button data-tr="ufpr" class="'+(S.tr=='ufpr'?'on':'')+'">Trilha UFPR</button> <button data-tr="fae" class="'+(S.tr=='fae'?'on':'')+'">Trilha FAE</button></div><div class="al">'+DIF[S.tr]+'</div>';
+(S.tr=='ufpr'?UF:FA).forEach(function(x,k){h+=item('f2'+S.tr+'-'+k,x)})}
+h+='<h3>Anotações</h3><textarea data-n="'+p.id+'" placeholder="Notas desta fase"></textarea></div>'});
+document.getElementById('rm').innerHTML=h;
+var t='';SK.forEach(function(s){t+='<div class="card"><h2>'+s.n+'</h2><h3>Nível 1 · Gratuito (agora)</h3><ul>'+s.a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><h3>Nível 2 · Pago (com renda de estágio)<span class="tag">FUTURO</span></h3><p>'+esc(s.b)+'</p></div>'});
+document.getElementById('tr').innerHTML=t;
+var c='<div class="card"><h2>Guia: seu primeiro relatório com a MRV (MRVE3)</h2><p>Você trabalha na empresa e conhece a operação por dentro: use isso como diferencial para mostrar visão prática a recrutadores.</p>';
+CS.forEach(function(x,k){c+=item('cs-'+k,(k+1)+'. '+x)});
+c+='<h3>Rascunho da tese</h3><textarea data-n="caso" placeholder="Tese, riscos, números-chave"></textarea></div>';
+document.getElementById('cs').innerHTML=c;
+document.querySelectorAll('textarea[data-n]').forEach(function(e){e.value=S.n[e.dataset.n]||''});
+upd()}
+function upd(){
+var a=ids(),d=a.filter(function(x){return S.c[x.id]}).length,pc=Math.round(d/a.length*100);
+document.getElementById('pc').textContent=pc+'%';document.getElementById('pb').style.width=pc+'%';
+document.getElementById('pn').textContent=d+' de '+a.length+' metas concluídas';
+var nx=a.filter(function(x){return !S.c[x.id]})[0];
+document.getElementById('nm').textContent=nx?nx.t:'Tudo concluído! Hora de aplicar para o Summer Job.';
+document.getElementById('fc').textContent=nx?nx.p.t:'Missão cumprida';
+var T=new Date(2029,11,1),n=new Date(),ms=T-n,dy=Math.max(0,Math.ceil(ms/864e5));
+document.getElementById('cd').textContent=dy+' dias (~'+Math.floor(dy/30.4)+' meses)'}
+document.addEventListener('change',function(e){var c=e.target.dataset.c;if(c){S.c[c]=e.target.checked;e.target.parentNode.classList.toggle('d',e.target.checked);save();upd()}});
+document.addEventListener('input',function(e){var n=e.target.dataset&&e.target.dataset.n;if(n){S.n[n]=e.target.value;save()}});
+document.addEventListener('click',function(e){var t=e.target.dataset.tr;if(t){S.tr=t;save();render()}});
+var tb=document.getElementById('tabs');
+tabs.forEach(function(n,k){var b=document.createElement('button');b.textContent=n;b.onclick=function(){show(k)};tb.appendChild(b)});
+function show(k){[].forEach.call(tb.children,function(b,i){b.classList.toggle('on',i==k)});for(var i=0;i<5;i++)document.getElementById('t'+i).classList.toggle('show',i==k)}
+document.getElementById('ex').onclick=function(){var b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='progresso-equity-research.json';a.click()};
+document.getElementById('rs').onclick=function(){if(confirm('Apagar todo o progresso e as anotações?')){S={c:{},n:{},tr:'ufpr',pm:0};save();render();ps()}};
+var focus=true,left=1500,iv=null;
+function fmt(){var m=Math.floor(left/60),s=left%60;document.getElementById('pt').textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+function ps(){document.getElementById('ps').textContent=S.pm}
+document.getElementById('p1').onclick=function(){if(iv)return;iv=setInterval(function(){left--;if(left<=0){if(focus){S.pm++;save();ps()}focus=!focus;left=focus?1500:300;document.getElementById('p4').textContent=focus?'Modo: Foco 25':'Modo: Pausa 5'}fmt()},1000)};
+document.getElementById('p2').onclick=function(){clearInterval(iv);iv=null};
+document.getElementById('p3').onclick=function(){clearInterval(iv);iv=null;focus=true;left=1500;document.getElementById('p4').textContent='Modo: Foco 25';fmt()};
+document.getElementById('p4').onclick=function(){clearInterval(iv);iv=null;focus=!focus;left=focus?1500:300;this.textContent=focus?'Modo: Foco 25':'Modo: Pausa 5';fmt()};
+render();show(0);fmt();ps();
+</script></body></html>
